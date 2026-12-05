@@ -42,16 +42,16 @@
     },
     "dependencies": {
         "@odiffey/discord-markdown": "^3.3.0",
-        "dayjs": "^1.11.21",
-        "discord.js": "^14.26.5",
+        "dayjs": "^1.11.23",
+        "discord.js": "^14.28.1",
         "node-vibrant": "^4.0.4"
     },
     "devDependencies": {
-        "@types/node": "^26.1.1",
-        "electron": "^43.1.0",
-        "electron-builder": "^26.15.3",
-        "glob": "^13.0.6",
-        "tsx": "^4.23.0",
+        "@types/node": "^26.6.11",
+        "electron": "^43.9.1",
+        "electron-builder": "^26.18.0",
+        "glob": "15",
+        "tsx": "^4.23.15",
         "typescript": "^7.0.2"
     }
 }
